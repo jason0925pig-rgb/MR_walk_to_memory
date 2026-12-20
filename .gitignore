@@ -1,0 +1,26 @@
+# --- Python ---
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# --- Node / Vite ---
+node_modules/
+web/dist/
+*.tsbuildinfo
+
+# --- Build intermediates (large, regenerate with scripts/convert_photos.py) ---
+build/
+*.ply
+*.log
+
+# --- External tools cloned locally (see README "重新生成高斯场景") ---
+tools/ml-sharp/
+
+# --- OS / editors ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

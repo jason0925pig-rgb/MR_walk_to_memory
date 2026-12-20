@@ -1,0 +1,18 @@
+{
+  "generatedAt": "2026-12-19T00:30:00Z",
+  "photos": [
+    {
+      "id": "Red_car",
+      "title": "Red Car",
+      "subtitle": "红色敞篷车 · 草地与蓝天",
+      "imageUrl": "/pictures/Red_car.jpg",
+      "lightSpzUrl": "/scenes/light/Red_car.spz",
+      "lightJsonUrl": "/scenes/light/Red_car.json",
+      "highSpzUrl": "/scenes/high/Red_car.spz",
+      "highJsonUrl": "/scenes/high/Red_car.json",
+      "hasLight": true,
+      "hasHigh": true,
+      "defaultWaterBox": null
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070b14" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="/icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+  <title>Walk Into Memory · Red Car</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #070b14;
+      color: #f8fafc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+    #app-canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+    #hud {
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      z-index: 20;
+      width: min(420px, calc(100vw - 32px));
+      background: rgba(11, 16, 28, 0.86);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      border-radius: 20px;
+      padding: 26px 24px 22px;
+      box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+      text-align: center;
+    }
+    #hud h1 {
+      margin: 0 0 6px;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+    #status-line {
+      font-size: 13px;
+      color: #93c5fd;
+      margin-bottom: 18px;
+      line-height: 1.4;
+    }
+    #xr-enter-btn {
+      width: 100%;
+      padding: 15px 16px;
+      border-radius: 14px;
+      border: none;
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      color: #ffffff;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    #xr-enter-btn:disabled {
+      background: #334155;
+      color: #94a3b8;
+      cursor: not-allowed;
+    }
+    .tips {
+      margin-top: 16px;
+      font-size: 12px;
+      color: #93a3b8;
+      line-height: 1.6;
+      text-align: left;
+    }
+    .other-demo {
+      display: block;
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid rgba(148, 163, 184, 0.2);
+      font-size: 13px;
+      color: #7dd3fc;
+      text-decoration: none;
+    }
+    .other-demo:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div id="hud">
+    <h1>Walk Into Memory</h1>
+    <div id="status-line">正在初始化场景资源...</div>
+    <button id="xr-enter-btn">检测 WebXR 中...</button>
+    <div class="tips">
+      进入 MR 后：右手拇指+食指连续捏两下 = 在当前视角刷新照片<br />
+      左手连续捏两下 = 切换 MR 透视 / 全沉浸 · 握拳 = 起风 · 伸手入画 = 粒子消散
+    </div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
